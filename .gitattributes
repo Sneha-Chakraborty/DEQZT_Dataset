@@ -1,0 +1,6 @@
+/cic_ids2017/Benign-Monday-no-metadata.parquet filter=lfs diff=lfs merge=lfs -text
+/cic_ids2017/DoS-Wednesday-no-metadata.parquet filter=lfs diff=lfs merge=lfs -text
+/output/dirichlet_training.parquet filter=lfs diff=lfs merge=lfs -text
+/output/normalized_cic.parquet filter=lfs diff=lfs merge=lfs -text
+/output/normalized_cic_harmonized.parquet filter=lfs diff=lfs merge=lfs -text
+/output/unified_normalized.parquet filter=lfs diff=lfs merge=lfs -text

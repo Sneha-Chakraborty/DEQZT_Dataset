@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "cic": 2313810,
+    "cloudtrail": 476,
+    "synth": 240000,
+    "unified": 2554286
+  },
+  "outputs": {
+    "unified": "D:\\research\\datasets\\output\\unified_normalized.parquet",
+    "dirichlet_training": "D:\\research\\datasets\\output\\dirichlet_training.parquet"
+  },
+  "cloudtrail_labeling_enabled": true,
+  "dirichlet": {
+    "hypotheses": [
+      "BENIGN",
+      "CREDENTIAL_MISUSE",
+      "PRIV_ESC",
+      "LATERAL_MOVEMENT",
+      "DATA_EXFILTRATION",
+      "DEFENSE_EVASION",
+      "NETWORK_INTRUSION"
+    ],
+    "alpha_prior": 1.0,
+    "evidence_clip": 50.0
+  }
+}
